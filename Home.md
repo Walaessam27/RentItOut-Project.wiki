@@ -72,6 +72,8 @@ RentItOut Project/
 │   ├── authcon.js
 │   ├── itemcon.js
 │   └── searchcon.js
+│   └── RatingController.js
+│   └── locationtroller.js
 
 2.├── routes/
 
@@ -80,7 +82,9 @@ RentItOut Project/
 │   ├── payment.js
 │   ├── rental.js
 │   ├── search.js
-│   └── security.js
+│   ├── security.js
+│   ├── locationRoutes.js
+│   └── RatingRoutes.js
 
 3.├── models/
 
