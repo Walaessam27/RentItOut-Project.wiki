@@ -11,9 +11,9 @@
      - [Item and User Management]()
      - [External API Integration]()
      - [Environment Management]()
-   - [Error Handling and Logging]()
+     - [Error Handling and Logging]()
    - [Additional Features]()
-   - [Business Logic]()
+     - [Business Logic]()
      - [Security Features]()
    - [Folder Structure]()
 
