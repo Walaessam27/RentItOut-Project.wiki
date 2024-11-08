@@ -4,19 +4,9 @@
 # Table of Contents
 1. Overview
 2. Architecture
-3. Libraries
-4. Tools
-
-
-
-# 2. Architecture
-
-## Server Layer (index.js)
-
-
-### Components:
-
-## Data Access Layer (Models)
+> * Server Layer (index.js)
+> > Components:
+> * Data Access Layer (Models)
 
 
 ## Database Layer (PostgreSQL)
