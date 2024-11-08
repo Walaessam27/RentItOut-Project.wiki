@@ -3,10 +3,10 @@ Welcome to the RentItOut project! This wiki will provide an overview of the appl
 
 
 # Table of Contents
-1. Overview
-2. Architecture
-3. Libraries
-4. Tools
+1. [Overview](https://github.com/Walaessam27/RentItOut-Project/wiki#1-overview)
+2. [Architecture](https://github.com/Walaessam27/RentItOut-Project/wiki#2-architecture)
+3. [Libraries](https://github.com/Walaessam27/RentItOut-Project/wiki#3-libraries)
+4. [Tools](https://github.com/Walaessam27/RentItOut-Project/wiki#3-tools)
 
 # 1. Overview
 In this project, you will develop a backend API for RentItOut, a platform where users can rent out everyday items they own but don't use frequently, such as tools, sports equipment, electronics, party supplies, and more. The goal is to create a circular economy that encourages sharing and reduces the need for people to purchase items they only need occasionally.
@@ -121,8 +121,6 @@ ORM for Node.js, enabling you to define database models, and relationships, and 
 Used for hashing user passwords to ensure that passwords are stored securely in the database.
 ## JSON web token (JWT):
 JSON web token is used for generating and verifying JSON web tokens (JWT) for user authentication. It provides secure authentication and authorization mechanisms, essential for protecting API endpoints.
-## MySQL:
-It enables efficient database operations like CRUD (Create, Read, Update, Delete) necessary for storing and retrieving application data. It's good for our application because of relationships.
 ## dotenv:
 Manages environment variables, allowing secure storage of sensitive data such as API keys, database credentials, and JWT secrets.
 ## axios:
