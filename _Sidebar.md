@@ -3,7 +3,7 @@
 
 2. [Architecture](https://github.com/Walaessam27/RentItOut-Project/wiki#2-architecture)
    - [Server Layer (index.js)](https://github.com/Walaessam27/RentItOut-Project/wiki#server-layer-indexjs)
-   - [Components](https://github.com/Walaessam27/RentItOut-Project/wiki#components)
+     - [Components](https://github.com/Walaessam27/RentItOut-Project/wiki#components)
    - [Data Access Layer (Models)](https://github.com/Walaessam27/RentItOut-Project/wiki#data-access-layer-models)
    - [Database Layer (PostgreSQL)](https://github.com/Walaessam27/RentItOut-Project/wiki#database-layer-postgresql)
    - [Main Features](https://github.com/Walaessam27/RentItOut-Project/wiki#main-features)
