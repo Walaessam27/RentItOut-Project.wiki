@@ -115,7 +115,7 @@ RentItOut Project/
 # 3. Libraries
 ## Express.js:
 Express.js is used as the web application framework to handle routing, middleware, and HTTP requests. It's lightweight, fast, and well-suited for building APIs with Node.js. The middleware ecosystem simplifies handling requests and responses.
-##Sequelize:
+## Sequelize:
 ORM for Node.js, enabling you to define database models, and relationships, and handle queries in a SQL database.
 ## bcryptjs:
 Used for hashing user passwords to ensure that passwords are stored securely in the database.
