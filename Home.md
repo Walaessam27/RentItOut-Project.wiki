@@ -6,7 +6,7 @@ Welcome to the RentItOut project! This wiki will provide an overview of the appl
 1. [Overview](https://github.com/Walaessam27/RentItOut-Project/wiki#1-overview)
 2. [Architecture](https://github.com/Walaessam27/RentItOut-Project/wiki#2-architecture)
 3. [Libraries](https://github.com/Walaessam27/RentItOut-Project/wiki#3-libraries)
-4. [Tools](https://github.com/Walaessam27/RentItOut-Project/wiki#3-tools)
+4. [Tools](https://github.com/Walaessam27/RentItOut-Project/wiki#4-tools)
 
 # 1. Overview
 In this project, you will develop a backend API for RentItOut, a platform where users can rent out everyday items they own but don't use frequently, such as tools, sports equipment, electronics, party supplies, and more. The goal is to create a circular economy that encourages sharing and reduces the need for people to purchase items they only need occasionally.
